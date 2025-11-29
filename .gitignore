@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+ENV/
+env/
+
+# VS Code
+.vscode/
+
+# System files
+.DS_Store
+*.log
+
+# MySQL auth or environment files (if created later)
+.env
