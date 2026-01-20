@@ -1,0 +1,5 @@
+The Pragmatic Programmer, 45.50
+Clean Architecture, 40.00
+Introduction to Algorithms, 85.00
+Harry Potter, 12.99
+The Alchemist, 15.00
